@@ -1,0 +1,211 @@
+﻿
+namespace WinMerger
+{
+    partial class Form1
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.tabControl1 = new System.Windows.Forms.TabControl();
+            this.tabPage1 = new System.Windows.Forms.TabPage();
+            this.tabPage2 = new System.Windows.Forms.TabPage();
+            this.Refresh = new System.Windows.Forms.Button();
+            this.Processes = new System.Windows.Forms.ListView();
+            this.Process_Label1 = new System.Windows.Forms.Label();
+            this.checkBox1 = new System.Windows.Forms.CheckBox();
+            this.Testbtn1 = new System.Windows.Forms.Button();
+            this.Testbtn2 = new System.Windows.Forms.Button();
+            this.input1 = new System.Windows.Forms.TextBox();
+            this.inputhint1 = new System.Windows.Forms.Label();
+            this.inputhint2 = new System.Windows.Forms.Label();
+            this.input2 = new System.Windows.Forms.TextBox();
+            this.tabControl1.SuspendLayout();
+            this.tabPage1.SuspendLayout();
+            this.SuspendLayout();
+            // 
+            // tabControl1
+            // 
+            this.tabControl1.Controls.Add(this.tabPage1);
+            this.tabControl1.Controls.Add(this.tabPage2);
+            this.tabControl1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tabControl1.Location = new System.Drawing.Point(0, 0);
+            this.tabControl1.Name = "tabControl1";
+            this.tabControl1.SelectedIndex = 0;
+            this.tabControl1.Size = new System.Drawing.Size(800, 450);
+            this.tabControl1.TabIndex = 1;
+            // 
+            // tabPage1
+            // 
+            this.tabPage1.Controls.Add(this.inputhint2);
+            this.tabPage1.Controls.Add(this.input2);
+            this.tabPage1.Controls.Add(this.inputhint1);
+            this.tabPage1.Controls.Add(this.input1);
+            this.tabPage1.Controls.Add(this.Testbtn2);
+            this.tabPage1.Controls.Add(this.Testbtn1);
+            this.tabPage1.Controls.Add(this.checkBox1);
+            this.tabPage1.Controls.Add(this.Process_Label1);
+            this.tabPage1.Controls.Add(this.Processes);
+            this.tabPage1.Controls.Add(this.Refresh);
+            this.tabPage1.Location = new System.Drawing.Point(4, 25);
+            this.tabPage1.Name = "tabPage1";
+            this.tabPage1.Padding = new System.Windows.Forms.Padding(3);
+            this.tabPage1.Size = new System.Drawing.Size(792, 421);
+            this.tabPage1.TabIndex = 0;
+            this.tabPage1.Text = "tabPage1";
+            this.tabPage1.UseVisualStyleBackColor = true;
+            // 
+            // tabPage2
+            // 
+            this.tabPage2.Location = new System.Drawing.Point(4, 25);
+            this.tabPage2.Name = "tabPage2";
+            this.tabPage2.Padding = new System.Windows.Forms.Padding(3);
+            this.tabPage2.Size = new System.Drawing.Size(792, 421);
+            this.tabPage2.TabIndex = 1;
+            this.tabPage2.Text = "tabPage2";
+            this.tabPage2.UseVisualStyleBackColor = true;
+            // 
+            // Refresh
+            // 
+            this.Refresh.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.Refresh.Location = new System.Drawing.Point(10, 392);
+            this.Refresh.Name = "Refresh";
+            this.Refresh.Size = new System.Drawing.Size(123, 23);
+            this.Refresh.TabIndex = 1;
+            this.Refresh.Text = "Manual Refresh";
+            this.Refresh.UseVisualStyleBackColor = true;
+            // 
+            // Processes
+            // 
+            this.Processes.HideSelection = false;
+            this.Processes.Location = new System.Drawing.Point(10, 32);
+            this.Processes.Name = "Processes";
+            this.Processes.Size = new System.Drawing.Size(268, 352);
+            this.Processes.TabIndex = 2;
+            this.Processes.UseCompatibleStateImageBehavior = false;
+            // 
+            // Process_Label1
+            // 
+            this.Process_Label1.AutoSize = true;
+            this.Process_Label1.Location = new System.Drawing.Point(8, 12);
+            this.Process_Label1.Name = "Process_Label1";
+            this.Process_Label1.Size = new System.Drawing.Size(74, 17);
+            this.Process_Label1.TabIndex = 3;
+            this.Process_Label1.Text = "Processes";
+            // 
+            // checkBox1
+            // 
+            this.checkBox1.AutoSize = true;
+            this.checkBox1.Location = new System.Drawing.Point(163, 394);
+            this.checkBox1.Name = "checkBox1";
+            this.checkBox1.Size = new System.Drawing.Size(115, 21);
+            this.checkBox1.TabIndex = 4;
+            this.checkBox1.Text = "All Processes";
+            this.checkBox1.UseVisualStyleBackColor = true;
+            // 
+            // Testbtn1
+            // 
+            this.Testbtn1.Location = new System.Drawing.Point(284, 148);
+            this.Testbtn1.Name = "Testbtn1";
+            this.Testbtn1.Size = new System.Drawing.Size(75, 23);
+            this.Testbtn1.TabIndex = 5;
+            this.Testbtn1.Text = "1";
+            this.Testbtn1.UseVisualStyleBackColor = true;
+            // 
+            // Testbtn2
+            // 
+            this.Testbtn2.Location = new System.Drawing.Point(284, 177);
+            this.Testbtn2.Name = "Testbtn2";
+            this.Testbtn2.Size = new System.Drawing.Size(75, 23);
+            this.Testbtn2.TabIndex = 6;
+            this.Testbtn2.Text = "2";
+            this.Testbtn2.UseVisualStyleBackColor = true;
+            // 
+            // input1
+            // 
+            this.input1.Location = new System.Drawing.Point(284, 32);
+            this.input1.Name = "input1";
+            this.input1.Size = new System.Drawing.Size(322, 22);
+            this.input1.TabIndex = 7;
+            // 
+            // inputhint1
+            // 
+            this.inputhint1.AutoSize = true;
+            this.inputhint1.Location = new System.Drawing.Point(281, 12);
+            this.inputhint1.Name = "inputhint1";
+            this.inputhint1.Size = new System.Drawing.Size(211, 17);
+            this.inputhint1.TabIndex = 8;
+            this.inputhint1.Text = "1. Program that will be attached:";
+            this.inputhint1.Click += new System.EventHandler(this.inputhint1_Click);
+            // 
+            // inputhint2
+            // 
+            this.inputhint2.AutoSize = true;
+            this.inputhint2.Location = new System.Drawing.Point(281, 62);
+            this.inputhint2.Name = "inputhint2";
+            this.inputhint2.Size = new System.Drawing.Size(349, 17);
+            this.inputhint2.TabIndex = 10;
+            this.inputhint2.Text = "2. Program where the program above will be attached.";
+            // 
+            // input2
+            // 
+            this.input2.Location = new System.Drawing.Point(284, 82);
+            this.input2.Name = "input2";
+            this.input2.Size = new System.Drawing.Size(322, 22);
+            this.input2.TabIndex = 9;
+            // 
+            // Form1
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.tabControl1);
+            this.Name = "Form1";
+            this.Text = "Form1";
+            this.tabControl1.ResumeLayout(false);
+            this.tabPage1.ResumeLayout(false);
+            this.tabPage1.PerformLayout();
+            this.ResumeLayout(false);
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.TabControl tabControl1;
+        private System.Windows.Forms.TabPage tabPage1;
+        private System.Windows.Forms.Button Testbtn2;
+        private System.Windows.Forms.Button Testbtn1;
+        private System.Windows.Forms.CheckBox checkBox1;
+        private System.Windows.Forms.Label Process_Label1;
+        private System.Windows.Forms.ListView Processes;
+        private System.Windows.Forms.Button Refresh;
+        private System.Windows.Forms.TabPage tabPage2;
+        private System.Windows.Forms.Label inputhint2;
+        private System.Windows.Forms.TextBox input2;
+        private System.Windows.Forms.Label inputhint1;
+        private System.Windows.Forms.TextBox input1;
+    }
+}
+
