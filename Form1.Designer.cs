@@ -1,7 +1,7 @@
 ﻿
 namespace WinMerger
 {
-    partial class Form1
+    partial class WinMergerForm1
     {
         /// <summary>
         /// Required designer variable.
@@ -42,8 +42,15 @@ namespace WinMerger
             this.inputhint1 = new System.Windows.Forms.Label();
             this.inputhint2 = new System.Windows.Forms.Label();
             this.input2 = new System.Windows.Forms.TextBox();
+            this.menuStrip1 = new System.Windows.Forms.MenuStrip();
+            this.fileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.helpToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.aboutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.helpToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.exitToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.tabControl1.SuspendLayout();
             this.tabPage1.SuspendLayout();
+            this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
             // tabControl1
@@ -51,10 +58,10 @@ namespace WinMerger
             this.tabControl1.Controls.Add(this.tabPage1);
             this.tabControl1.Controls.Add(this.tabPage2);
             this.tabControl1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tabControl1.Location = new System.Drawing.Point(0, 0);
+            this.tabControl1.Location = new System.Drawing.Point(0, 28);
             this.tabControl1.Name = "tabControl1";
             this.tabControl1.SelectedIndex = 0;
-            this.tabControl1.Size = new System.Drawing.Size(800, 450);
+            this.tabControl1.Size = new System.Drawing.Size(800, 451);
             this.tabControl1.TabIndex = 1;
             // 
             // tabPage1
@@ -72,7 +79,7 @@ namespace WinMerger
             this.tabPage1.Location = new System.Drawing.Point(4, 25);
             this.tabPage1.Name = "tabPage1";
             this.tabPage1.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage1.Size = new System.Drawing.Size(792, 421);
+            this.tabPage1.Size = new System.Drawing.Size(792, 422);
             this.tabPage1.TabIndex = 0;
             this.tabPage1.Text = "tabPage1";
             this.tabPage1.UseVisualStyleBackColor = true;
@@ -90,21 +97,25 @@ namespace WinMerger
             // Refresh
             // 
             this.Refresh.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.Refresh.Location = new System.Drawing.Point(10, 392);
+            this.Refresh.Location = new System.Drawing.Point(10, 393);
             this.Refresh.Name = "Refresh";
             this.Refresh.Size = new System.Drawing.Size(123, 23);
             this.Refresh.TabIndex = 1;
             this.Refresh.Text = "Manual Refresh";
             this.Refresh.UseVisualStyleBackColor = true;
+            this.Refresh.Click += new System.EventHandler(this.Refresh_Click);
             // 
             // Processes
             // 
+            this.Processes.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left)));
             this.Processes.HideSelection = false;
             this.Processes.Location = new System.Drawing.Point(10, 32);
             this.Processes.Name = "Processes";
-            this.Processes.Size = new System.Drawing.Size(268, 352);
+            this.Processes.Size = new System.Drawing.Size(268, 355);
             this.Processes.TabIndex = 2;
             this.Processes.UseCompatibleStateImageBehavior = false;
+            this.Processes.View = System.Windows.Forms.View.Details;
             // 
             // Process_Label1
             // 
@@ -117,8 +128,9 @@ namespace WinMerger
             // 
             // checkBox1
             // 
+            this.checkBox1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.checkBox1.AutoSize = true;
-            this.checkBox1.Location = new System.Drawing.Point(163, 394);
+            this.checkBox1.Location = new System.Drawing.Point(139, 395);
             this.checkBox1.Name = "checkBox1";
             this.checkBox1.Size = new System.Drawing.Size(115, 21);
             this.checkBox1.TabIndex = 4;
@@ -127,7 +139,7 @@ namespace WinMerger
             // 
             // Testbtn1
             // 
-            this.Testbtn1.Location = new System.Drawing.Point(284, 148);
+            this.Testbtn1.Location = new System.Drawing.Point(284, 364);
             this.Testbtn1.Name = "Testbtn1";
             this.Testbtn1.Size = new System.Drawing.Size(75, 23);
             this.Testbtn1.TabIndex = 5;
@@ -136,7 +148,7 @@ namespace WinMerger
             // 
             // Testbtn2
             // 
-            this.Testbtn2.Location = new System.Drawing.Point(284, 177);
+            this.Testbtn2.Location = new System.Drawing.Point(365, 364);
             this.Testbtn2.Name = "Testbtn2";
             this.Testbtn2.Size = new System.Drawing.Size(75, 23);
             this.Testbtn2.TabIndex = 6;
@@ -145,7 +157,7 @@ namespace WinMerger
             // 
             // input1
             // 
-            this.input1.Location = new System.Drawing.Point(284, 32);
+            this.input1.Location = new System.Drawing.Point(284, 52);
             this.input1.Name = "input1";
             this.input1.Size = new System.Drawing.Size(322, 22);
             this.input1.TabIndex = 7;
@@ -153,7 +165,7 @@ namespace WinMerger
             // inputhint1
             // 
             this.inputhint1.AutoSize = true;
-            this.inputhint1.Location = new System.Drawing.Point(281, 12);
+            this.inputhint1.Location = new System.Drawing.Point(281, 32);
             this.inputhint1.Name = "inputhint1";
             this.inputhint1.Size = new System.Drawing.Size(211, 17);
             this.inputhint1.TabIndex = 8;
@@ -163,7 +175,7 @@ namespace WinMerger
             // inputhint2
             // 
             this.inputhint2.AutoSize = true;
-            this.inputhint2.Location = new System.Drawing.Point(281, 62);
+            this.inputhint2.Location = new System.Drawing.Point(281, 82);
             this.inputhint2.Name = "inputhint2";
             this.inputhint2.Size = new System.Drawing.Size(349, 17);
             this.inputhint2.TabIndex = 10;
@@ -171,23 +183,76 @@ namespace WinMerger
             // 
             // input2
             // 
-            this.input2.Location = new System.Drawing.Point(284, 82);
+            this.input2.Location = new System.Drawing.Point(284, 102);
             this.input2.Name = "input2";
             this.input2.Size = new System.Drawing.Size(322, 22);
             this.input2.TabIndex = 9;
             // 
-            // Form1
+            // menuStrip1
+            // 
+            this.menuStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
+            this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.fileToolStripMenuItem,
+            this.helpToolStripMenuItem});
+            this.menuStrip1.Location = new System.Drawing.Point(0, 0);
+            this.menuStrip1.Name = "menuStrip1";
+            this.menuStrip1.Size = new System.Drawing.Size(800, 28);
+            this.menuStrip1.TabIndex = 2;
+            this.menuStrip1.Text = "menuStrip1";
+            // 
+            // fileToolStripMenuItem
+            // 
+            this.fileToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.exitToolStripMenuItem});
+            this.fileToolStripMenuItem.Name = "fileToolStripMenuItem";
+            this.fileToolStripMenuItem.Size = new System.Drawing.Size(46, 24);
+            this.fileToolStripMenuItem.Text = "File";
+            // 
+            // helpToolStripMenuItem
+            // 
+            this.helpToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.helpToolStripMenuItem1,
+            this.aboutToolStripMenuItem});
+            this.helpToolStripMenuItem.Name = "helpToolStripMenuItem";
+            this.helpToolStripMenuItem.Size = new System.Drawing.Size(55, 24);
+            this.helpToolStripMenuItem.Text = "Help";
+            // 
+            // aboutToolStripMenuItem
+            // 
+            this.aboutToolStripMenuItem.Name = "aboutToolStripMenuItem";
+            this.aboutToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.aboutToolStripMenuItem.Text = "About";
+            this.aboutToolStripMenuItem.Click += new System.EventHandler(this.aboutToolStripMenuItem_Click);
+            // 
+            // helpToolStripMenuItem1
+            // 
+            this.helpToolStripMenuItem1.Name = "helpToolStripMenuItem1";
+            this.helpToolStripMenuItem1.Size = new System.Drawing.Size(224, 26);
+            this.helpToolStripMenuItem1.Text = "Help";
+            // 
+            // exitToolStripMenuItem
+            // 
+            this.exitToolStripMenuItem.Name = "exitToolStripMenuItem";
+            this.exitToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.exitToolStripMenuItem.Text = "Exit";
+            // 
+            // WinMergerForm1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(800, 479);
             this.Controls.Add(this.tabControl1);
-            this.Name = "Form1";
-            this.Text = "Form1";
+            this.Controls.Add(this.menuStrip1);
+            this.MainMenuStrip = this.menuStrip1;
+            this.Name = "WinMergerForm1";
+            this.Text = "Vuki\'s Window Merger";
             this.tabControl1.ResumeLayout(false);
             this.tabPage1.ResumeLayout(false);
             this.tabPage1.PerformLayout();
+            this.menuStrip1.ResumeLayout(false);
+            this.menuStrip1.PerformLayout();
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -206,6 +271,12 @@ namespace WinMerger
         private System.Windows.Forms.TextBox input2;
         private System.Windows.Forms.Label inputhint1;
         private System.Windows.Forms.TextBox input1;
+        private System.Windows.Forms.MenuStrip menuStrip1;
+        private System.Windows.Forms.ToolStripMenuItem fileToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem exitToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem helpToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem helpToolStripMenuItem1;
+        private System.Windows.Forms.ToolStripMenuItem aboutToolStripMenuItem;
     }
 }
 
