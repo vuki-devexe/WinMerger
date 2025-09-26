@@ -57,19 +57,70 @@ namespace WinMerger
                 }
             }
         }
-        private void inputhint1_Click(object sender, EventArgs e)
-        {
-
-        }
 
         private void aboutToolStripMenuItem_Click(object sender, EventArgs e)
         {
 
         }
+        public void About_Process(int procid) {
+            try
+            {
+                Process p = Process.GetProcessById(procid);
+                string message =
+                    $"Process Name: {p.ProcessName}{Environment.NewLine}" +
+                    $"Process ID: {p.Id}{Environment.NewLine}" +
+                    $"Process Main Window Title: {p.MainWindowTitle}{Environment.NewLine}" +
+                    $"Process Used memory: {Math.Round((double)p.WorkingSet64 / 1024 / 1024, 2)}{Environment.NewLine}" +
+                    $"Process Time launched: {p.StartTime}{Environment.NewLine}" +
+                    $"Process Handle Count: {p.HandleCount}";
+                MessageBox.Show(message, $"Info about selected process: {p.ProcessName}", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+            catch (Exception e){
+                MessageBox.Show(e.ToString());
+            }
+        }
 
         private void Refresh_Click(object sender, EventArgs e)
         {
             refresh_processes();
+        }
+
+        private void checkBox1_CheckedChanged(object sender, EventArgs e)
+        {
+            refresh_processes();
+        }
+
+        private void Processes_MouseDown(object sender, MouseEventArgs e)
+        {
+            if (e.Button == MouseButtons.Right)
+            {
+                ListViewItem item = Processes.GetItemAt(e.X, e.Y);
+                if (item != null)
+                {
+                    item.Selected = true;
+                    ProcessesContextMenu.Show(Processes, e.Location);
+                }
+                else
+                {
+
+                }
+            }
+        }
+
+        private void WinSpyGet_Click(object sender, EventArgs e)
+        {
+            Process.Start("start https://github.com/strobejb/winspy/releases/");
+
+        }
+
+        private void infoToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            if (Processes.FocusedItem == null)
+            {
+                return;
+            }
+            int procid = Convert.ToInt32(Processes.FocusedItem.Tag);
+            About_Process(procid);
         }
     }
 }

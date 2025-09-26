@@ -29,6 +29,7 @@ namespace WinMerger
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             this.tabControl1 = new System.Windows.Forms.TabControl();
             this.tabPage1 = new System.Windows.Forms.TabPage();
             this.tabPage2 = new System.Windows.Forms.TabPage();
@@ -48,9 +49,16 @@ namespace WinMerger
             this.aboutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.helpToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.exitToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.ProcessesContextMenu = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.setProcessIDTo1ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.setProcessIDTo2 = new System.Windows.Forms.ToolStripMenuItem();
+            this.asdToolStripMenuItem = new System.Windows.Forms.ToolStripSeparator();
+            this.infoToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.WinSpyGet = new System.Windows.Forms.Button();
             this.tabControl1.SuspendLayout();
             this.tabPage1.SuspendLayout();
             this.menuStrip1.SuspendLayout();
+            this.ProcessesContextMenu.SuspendLayout();
             this.SuspendLayout();
             // 
             // tabControl1
@@ -66,6 +74,7 @@ namespace WinMerger
             // 
             // tabPage1
             // 
+            this.tabPage1.Controls.Add(this.WinSpyGet);
             this.tabPage1.Controls.Add(this.inputhint2);
             this.tabPage1.Controls.Add(this.input2);
             this.tabPage1.Controls.Add(this.inputhint1);
@@ -89,7 +98,7 @@ namespace WinMerger
             this.tabPage2.Location = new System.Drawing.Point(4, 25);
             this.tabPage2.Name = "tabPage2";
             this.tabPage2.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage2.Size = new System.Drawing.Size(792, 421);
+            this.tabPage2.Size = new System.Drawing.Size(792, 422);
             this.tabPage2.TabIndex = 1;
             this.tabPage2.Text = "tabPage2";
             this.tabPage2.UseVisualStyleBackColor = true;
@@ -115,7 +124,8 @@ namespace WinMerger
             this.Processes.Size = new System.Drawing.Size(268, 355);
             this.Processes.TabIndex = 2;
             this.Processes.UseCompatibleStateImageBehavior = false;
-            this.Processes.View = System.Windows.Forms.View.Details;
+            this.Processes.View = System.Windows.Forms.View.Tile;
+            this.Processes.MouseDown += new System.Windows.Forms.MouseEventHandler(this.Processes_MouseDown);
             // 
             // Process_Label1
             // 
@@ -136,6 +146,7 @@ namespace WinMerger
             this.checkBox1.TabIndex = 4;
             this.checkBox1.Text = "All Processes";
             this.checkBox1.UseVisualStyleBackColor = true;
+            this.checkBox1.CheckedChanged += new System.EventHandler(this.checkBox1_CheckedChanged);
             // 
             // Testbtn1
             // 
@@ -170,7 +181,6 @@ namespace WinMerger
             this.inputhint1.Size = new System.Drawing.Size(211, 17);
             this.inputhint1.TabIndex = 8;
             this.inputhint1.Text = "1. Program that will be attached:";
-            this.inputhint1.Click += new System.EventHandler(this.inputhint1_Click);
             // 
             // inputhint2
             // 
@@ -236,6 +246,51 @@ namespace WinMerger
             this.exitToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
             this.exitToolStripMenuItem.Text = "Exit";
             // 
+            // ProcessesContextMenu
+            // 
+            this.ProcessesContextMenu.ImageScalingSize = new System.Drawing.Size(20, 20);
+            this.ProcessesContextMenu.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.setProcessIDTo1ToolStripMenuItem,
+            this.setProcessIDTo2,
+            this.asdToolStripMenuItem,
+            this.infoToolStripMenuItem});
+            this.ProcessesContextMenu.Name = "ProcessesContextMenu";
+            this.ProcessesContextMenu.Size = new System.Drawing.Size(202, 82);
+            // 
+            // setProcessIDTo1ToolStripMenuItem
+            // 
+            this.setProcessIDTo1ToolStripMenuItem.Name = "setProcessIDTo1ToolStripMenuItem";
+            this.setProcessIDTo1ToolStripMenuItem.Size = new System.Drawing.Size(210, 24);
+            this.setProcessIDTo1ToolStripMenuItem.Text = "Set Process ID to 1";
+            // 
+            // setProcessIDTo2
+            // 
+            this.setProcessIDTo2.Name = "setProcessIDTo2";
+            this.setProcessIDTo2.Size = new System.Drawing.Size(210, 24);
+            this.setProcessIDTo2.Text = "Set Process ID to 2";
+            // 
+            // asdToolStripMenuItem
+            // 
+            this.asdToolStripMenuItem.Name = "asdToolStripMenuItem";
+            this.asdToolStripMenuItem.Size = new System.Drawing.Size(207, 6);
+            // 
+            // infoToolStripMenuItem
+            // 
+            this.infoToolStripMenuItem.Name = "infoToolStripMenuItem";
+            this.infoToolStripMenuItem.Size = new System.Drawing.Size(210, 24);
+            this.infoToolStripMenuItem.Text = "Info";
+            this.infoToolStripMenuItem.Click += new System.EventHandler(this.infoToolStripMenuItem_Click);
+            // 
+            // WinSpyGet
+            // 
+            this.WinSpyGet.Location = new System.Drawing.Point(284, 393);
+            this.WinSpyGet.Name = "WinSpyGet";
+            this.WinSpyGet.Size = new System.Drawing.Size(156, 23);
+            this.WinSpyGet.TabIndex = 11;
+            this.WinSpyGet.Text = "Get WinSpy";
+            this.WinSpyGet.UseVisualStyleBackColor = true;
+            this.WinSpyGet.Click += new System.EventHandler(this.WinSpyGet_Click);
+            // 
             // WinMergerForm1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -251,6 +306,7 @@ namespace WinMerger
             this.tabPage1.PerformLayout();
             this.menuStrip1.ResumeLayout(false);
             this.menuStrip1.PerformLayout();
+            this.ProcessesContextMenu.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -277,6 +333,12 @@ namespace WinMerger
         private System.Windows.Forms.ToolStripMenuItem helpToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem helpToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem aboutToolStripMenuItem;
+        private System.Windows.Forms.ContextMenuStrip ProcessesContextMenu;
+        private System.Windows.Forms.ToolStripMenuItem setProcessIDTo1ToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem setProcessIDTo2;
+        private System.Windows.Forms.ToolStripSeparator asdToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem infoToolStripMenuItem;
+        private System.Windows.Forms.Button WinSpyGet;
     }
 }
 
